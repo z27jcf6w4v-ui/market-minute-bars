@@ -1,10 +1,8 @@
 {
-  "session": "2026-12-04",
+  "session": "2026-12-08",
   "requested": 34,
-  "symbols_with_data": 33,
-  "rows": 12808,
-  "failed_symbols": [
-    "META"
-  ],
-  "generated_at_et": "2026-12-04T21:29:10.205925-05:00"
+  "symbols_with_data": 34,
+  "rows": 13171,
+  "failed_symbols": [],
+  "generated_at_et": "2026-12-08T23:50:34.966709-05:00"
 }
